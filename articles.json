@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-05T19:57:45Z",
+  "updatedAt": "2026-12-06T06:13:11Z",
   "articles": [
+    {
+      "id": "cf5d970bb8a5f48a",
+      "title": "Holiday Gifts Hiding in Your Wallet: How To Share Your Credit Card Perks",
+      "summary": "Many credit cards come with perks that are perfect for gifting.",
+      "url": "https://awardwallet.com/credit-cards/card-benefits-you-can-give-away/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-05T23:51:44Z",
+      "source": "AwardWallet"
+    },
+    {
+      "id": "dd1f4fcef66f202e",
+      "title": "How do you discover new destinations to visit? (A Carrie commentary)",
+      "summary": "On our most recent Ask Us Anything, Live, one listener asked \u201cWhat do you use to discover new places you\u2019d be interested in?\u201d It\u2019s a great\u2026",
+      "url": "https://frequentmiler.com/how-do-you-discover-new-destinations-to-visit-a-carrie-commentary/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Zengzhou-1.jpg",
+      "category": "Card Updates",
+      "publishedAt": "2026-12-05T23:45:08Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "1f273407d12a0254",
+      "title": "Weekly Review: December 05, 2026",
+      "summary": "I hope everyone is having a nice weekend so far!",
+      "url": "https://onemileatatime.com/weekly-review/2026-12-05/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2026/12/Aer-Lingus-Lounge-JFK-4.jpg?width=1200&quality=75&height=801&aspect_ratio=400%3A267",
+      "category": "Tips",
+      "publishedAt": "2026-12-05T21:50:00Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "1b8557f05f87ff19",
+      "title": "How To Use Alaska Atmos Points To Reach (Almost) Every Continent",
+      "summary": "Thanks to Alaska Airlines\u2019 membership in the Oneworld alliance, along with partnerships with several non-alliance carriers, travelers can u\u2026",
+      "url": "https://awardwallet.com/airlines/alaska-atmos-rewards/redeem-alaska-miles-every-continent/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-05T21:10:02Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "5161254cba2ebc71",
       "title": "Janu Tokyo Review: How Aman\u2019s Younger, Livelier Sibling Compares",
@@ -47,7 +87,7 @@
       "summary": "Capital One miles offer valuable redemption opportunities through a wide range of airline and hotel partners.",
       "url": "https://awardwallet.com/credit-cards/capital-one-rewards/best-capital-one-transfer-partners/",
       "thumbnailUrl": null,
-      "category": "Tips",
+      "category": "Deals",
       "publishedAt": "2026-12-05T18:10:02Z",
       "source": "AwardWallet"
     },
@@ -460,46 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-03T21:20:12Z",
       "source": "AwardWallet"
-    },
-    {
-      "id": "bc8997f0f496c656",
-      "title": "[Targeted] Chase Amazon Visa: Spend $30 On Select AI Tools & Get $10 Back (ChatGPT, Claude, Perplexity & More)",
-      "summary": "Chase Amazon card: get $10 back after spending $30 on select AI tools, including ChatGPT, Claude, Perplexity, and more, through February 28\u2026",
-      "url": "https://www.doctorofcredit.com/targeted-chase-amazon-visa-spend-30-on-select-ai-tools-get-10-back-chatgpt-claude-perplexity-more/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-03T21:05:57Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "f783cb34c81aa506",
-      "title": "Earn up to 30X at Sam\u2019s Club today via Capital One Shopping and Capital One Offers",
-      "summary": "Capital One Shopping and Capital One Offers are featuring up to 30%/20X miles back for Sam\u2019s Club purchases today.",
-      "url": "https://frequentmiler.com/earn-up-to-30x-at-sams-club-today-via-capital-one-shopping-and-capital-one-offers/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Sams-Club-Capital-One-Shopping.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-03T20:45:25Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "57f2132cd1fa6c98",
-      "title": "Bilt Blue Review\u2014How The No Annual Fee Card Turns Everyday Spending Into Points On Rent And Mortgage Payments",
-      "summary": "Most people that use Bilt Blue will effectively earn more than two points per dollar on their spending, the card has no annual fee, and it\u2026",
-      "url": "https://viewfromthewing.com/bilt-blue-review-how-the-no-annual-fee-card-turns-everyday-spending-into-points-on-rent-and-mortgage-payments/",
-      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/01/3-bilt-cards.jpg",
-      "category": "Tips",
-      "publishedAt": "2026-12-03T19:04:35Z",
-      "source": "View from the Wing"
-    },
-    {
-      "id": "2d24d66313506317",
-      "title": "Citi / AA Platinum Select World Elite Mastercard review: Best for casual American Airlines flyers",
-      "summary": "The Citi AAdvantage Platinum Select World Elite Mastercard offers an elevated earning rate on American Airlines purchases and benefits for\u2026",
-      "url": "https://thepointsguy.com/credit-cards/reviews/card-review-citiaadvantage-platinum-select/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2022/04/DSC08953.jpg",
-      "category": "Tips",
-      "publishedAt": "2026-12-03T19:00:20Z",
-      "source": "The Points Guy"
     }
   ]
 }
