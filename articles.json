@@ -1,6 +1,276 @@
 {
-  "updatedAt": "2026-12-16T16:47:11Z",
+  "updatedAt": "2026-12-16T23:48:39Z",
   "articles": [
+    {
+      "id": "8b6f69a37167185c",
+      "title": "Uber Planning On Launching New Credit Card",
+      "summary": "According to documents sighted by WSJ Uber is in talks with banks to launch a new Uber credit card.",
+      "url": "https://www.doctorofcredit.com/uber-planning-on-launching-new-credit-card/",
+      "thumbnailUrl": null,
+      "category": "Card Updates",
+      "publishedAt": "2026-12-16T23:06:28Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "a82e714f503bbb1a",
+      "title": "Eat out, earn more: Guide to card-linked dining programs for airlines, hotels & more",
+      "summary": "One of the ways to earn points, miles and/or cashback on your everyday spend is to link your payment card(s) to dining programs that offer\u2026",
+      "url": "https://frequentmiler.com/hotel-airline-loyalty-program-dining-programs/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2025/08/Restaurant-dining-eating-out.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-16T22:46:49Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "837eb3190c9a5abc",
+      "title": "United Airlines Put Vasu Raja In Charge Of MileagePlus \u2014 Why The Executive American Pushed Out Could Double Loyalty Profits",
+      "summary": "Vasu Raja is taking over United Airlines MileagePlus.",
+      "url": "https://viewfromthewing.com/united-airlines-put-vasu-raja-in-charge-of-mileageplus-why-the-executive-american-pushed-out-could-double-loyalty-profits/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2023/05/united-next.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T22:01:49Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "843370c0082bbf6e",
+      "title": "Is the Amex Platinum worth the annual fee?",
+      "summary": "The American Express Platinum card has a steep $895 annual fee, leading many to wonder whether it's worth it.",
+      "url": "https://thepointsguy.com/credit-cards/is-amex-platinum-worth-fee/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/929a50f881e69d12742076dcfbaed4fd96f28c40-2120x1414.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Tips",
+      "publishedAt": "2026-12-16T22:00:46Z",
+      "source": "The Points Guy"
+    },
+    {
+      "id": "22d45c863384d418",
+      "title": "Sixt Citi Offer: Get $20 back when spending $200+",
+      "summary": "There\u2019s currently a targeted Citi Offer for Sixt Rent a Car that\u2019s giving a $20 statement credit when spending $200 or more on a single ren\u2026",
+      "url": "https://frequentmiler.com/sixt-citi-offer-get-20-back-when-spending-200/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Sixt-Rent-A-Car.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T21:45:59Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "1a2b14a5968672de",
+      "title": "Hilton Honors 2027 \u201cMore Stays, More Points\u201d Promo: Stay 125 Times In 90 Nights, Get A Free Night At A Top Hotel",
+      "summary": "Hilton Honors has announced its first 2027 promotion, offering 1,000 bonus points per stay and 5,000 more every five stays.",
+      "url": "https://onemileatatime.com/deals/hilton-honors-promotion/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2021/11/Waldorf-Astoria-Amsterdam-26.jpeg?width=1200&quality=75&height=917&aspect_ratio=1200%3A917",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T21:13:16Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "5c65cf453747bde8",
+      "title": "Amex Membership Rewards Cards: Every Personal and Business Card That Earns Points",
+      "summary": "American Express Membership Rewards are among the most versatile points in travel.",
+      "url": "https://awardwallet.com/credit-cards/amex-membership-rewards/amex-rewards-cards/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-16T21:10:03Z",
+      "source": "AwardWallet"
+    },
+    {
+      "id": "c23c34b54cd02e4a",
+      "title": "Get $10 back when spending $20+ with Uber Eats Citi Offer (can use up to two times)",
+      "summary": "An Uber Eats Citi Offer has returned and it\u2019s better than some previous offers.",
+      "url": "https://frequentmiler.com/get-10-back-when-spending-20-with-uber-eats-citi-offer-can-use-up-to-two-times/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2022/04/Uber-Eats-Delivery-Driver.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T20:45:23Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "b508eecbc9a7968e",
+      "title": "Wow: Ousted American Executive Vasu Raja Will Now Run United MileagePlus",
+      "summary": "United is making former American executive Vasu Raja president of MileagePlus, while current president Jarad Fisher shifts to negotiating t\u2026",
+      "url": "https://onemileatatime.com/news/vasu-raja-united-mileageplus/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2025/02/United-First-Class-737-MAX-9.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T20:27:02Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "e9e10f73a7884b47",
+      "title": "Amex Graphite offer: See if you're eligible for as high as $2,000 cash back",
+      "summary": "Amex just launched the Graphite Business Cash.",
+      "url": "https://thepointsguy.com/credit-cards/amex-graphite-card-current-offer/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/bc787358eb5536df1dd64325dc064b3b59550f25-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T20:00:55Z",
+      "source": "The Points Guy"
+    },
+    {
+      "id": "164f974695106cbd",
+      "title": "United Launches 41-Seat CRJ-450, As Worst Regional Jet Gets Major Glow-Up!",
+      "summary": "United is rebranding the CRJ-200 as the 41-seat CRJ-450, adding first class, Starlink Wi-Fi and bigger bins.",
+      "url": "https://onemileatatime.com/news/united-crj-450/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2026/03/United-CRJ-450-Cabin-1.jpg?width=1200&quality=75&height=800&aspect_ratio=3%3A2",
+      "category": "News",
+      "publishedAt": "2026-12-16T19:54:32Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "cde1a0ec74f4d4d8",
+      "title": "(Repost) Citi Strata Elite Signup Bonus: 75,000 Points + $300 Rakuten Cashback + Triple Dip Opportunity",
+      "summary": "Get 75,000 Citi ThankYou points plus $300 cash back via Rakuten.",
+      "url": "https://www.doctorofcredit.com/citi-strata-elite-signup-bonus-75000-points-300-rakuten-cashback-triple-dip-opportunity/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-16T19:53:20Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "8bdca1cfa3ceca61",
+      "title": "Save 30% on Roame with exclusive promo code FM30",
+      "summary": "We\u2019ve written about Roame.Travel before, an award tool that can be particularly useful when searching award availability with Oneworld airl\u2026",
+      "url": "https://frequentmiler.com/save-30-on-roame-with-exclusive-promo-code-fm30/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2025/12/Roame-Travel-stats-2025.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T19:45:00Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "88810e60a8871a57",
+      "title": "Rakuten Adds More Citi Cards To Portal (Up To $300)",
+      "summary": "Update 12/16/26: Matching or beating all time highs: $300 on Strata Elite, $225 on Double Cash, Strata Premier, and Strata.",
+      "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-16T19:37:01Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "581d4dd8e2c286dc",
+      "title": "Coinbase Brokerage: 3% Transfer Match On Up To $100,000 (5% With Preferred Membership)",
+      "summary": "Coinbase is offering a 3% transfer match (5% match for Preferred members) on up to $100,000 in qualifying deposits.",
+      "url": "https://www.doctorofcredit.com/coinbase-brokerage-3-transfer-match-on-up-to-100000-5-with-preferred-membership/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-16T19:20:14Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "d77f643526e8daa2",
+      "title": "Chase Freedom Flex Vs. Freedom Unlimited: Which Is Best For You?",
+      "summary": "Chase Freedom Flex and Freedom Unlimited both earn Ultimate Rewards points with no annual fee.",
+      "url": "https://onemileatatime.com/reviews/credit-cards/chase/chase-freedom-flex-vs-freedom-unlimited/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2019/12/Alila-Ventana-Big-Sur-111.jpg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
+      "category": "Tips",
+      "publishedAt": "2026-12-16T18:59:21Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "fc8cf0d73e4a3edc",
+      "title": "Best Buy Citi Offer: Save $10 when spending $200 (can be used twice)",
+      "summary": "A Citi Offer has returned which saves you $10 at Best Buy when you make a single purchase of $200 or more and can be used twice.",
+      "url": "https://frequentmiler.com/best-buy-citi-offer-save-10-when-spending-200/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2020/11/Best-Buy-Laptop.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T18:45:37Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "f0d3b26703639ffb",
+      "title": "Capital One Offers: 10%-21% Back at Popular Stores (CVS, Walgreens, McDonald\u2019s, 7-Eleven & More)",
+      "summary": "Capital One Offers: Get 18% cash back at CVS and 10% back at Walgreens on in-store purchases through November 23, 2026.",
+      "url": "https://www.doctorofcredit.com/capital-one-offers-18-back-at-cvs-10-back-at-walgreens/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-16T18:38:29Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "b1f1a6532ca8c900",
+      "title": "Capital One Offers: Amazon, Aldi, Chevron, Whole Foods, Trader Joe\u2019s, Circle K, Marshalls, TJMaxx \u2013 Get $5 Back on $20 Spend",
+      "summary": "Check your Capital One Offers in the login for the following offers: Get $5 back with $20 spend on Amazon.com.",
+      "url": "https://www.doctorofcredit.com/capital-one-offers-amazon-trader-joes-get-5-back-on-20-spend/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-16T18:33:00Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "262c92fe74088b2c",
+      "title": "Hyatt Brand Explorer: Earn a Free Night Award for Every Five Brands You Try",
+      "summary": "Thanks to some recent additions to Hyatt's portfolio, you can now earn up to seven free night awards simply by staying at different Hyatt b\u2026",
+      "url": "https://awardwallet.com/hotels/world-of-hyatt/hyatt-brand-explorer/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-16T18:10:03Z",
+      "source": "AwardWallet"
+    },
+    {
+      "id": "11db9471a7acfe9d",
+      "title": "9 ways to make the most of the Amex Gold Card's benefits",
+      "summary": "A guide to the Amex Gold's best perks that you can maximize for travel and dining.",
+      "url": "https://thepointsguy.com/credit-cards/maximizing-amex-gold-card/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/b5937cdded964bab0142115007053d57b3df08f0-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Tips",
+      "publishedAt": "2026-12-16T18:01:09Z",
+      "source": "The Points Guy"
+    },
+    {
+      "id": "0aadb575765705a6",
+      "title": "Bilt Credit Card Guide: Compare Benefits And Rewards Of All 3 Bilt Cards",
+      "summary": "Bilt now offers three Mastercard credit cards, with annual fees from $0 to $495.",
+      "url": "https://onemileatatime.com/reviews/credit-cards/bilt/bilt-credit-card-comparison/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2022/02/Qatar-Airways-787-9-Business-Class-1.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
+      "category": "Tips",
+      "publishedAt": "2026-12-16T18:00:19Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "469f1183ed2e990c",
+      "title": "JetBlue sale: Up to 20% off airfare, awards from 4K points",
+      "summary": "JetBlue is running both a cash and award sale for the next few days, giving discounts of up to 20% on cash flights, with award flights star\u2026",
+      "url": "https://frequentmiler.com/jetblue-sale-up-to-20-off-airfare-awards-from-4k-points/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/JetBlue-sale-up-to-20-discount.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T17:45:43Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "57006423f55dd7ae",
+      "title": "Air Canada Adds RwandAir Awards \u2014 But 20 Extra Minutes In Business Class Can Cost You 30,000 More Points",
+      "summary": "Starting today you can redeem Air Canada Aeroplan points for travel on RwandAir.",
+      "url": "https://viewfromthewing.com/air-canada-adds-rwandair-awards-but-20-extra-minutes-in-business-class-can-cost-you-30000-more-points/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/12/rwandair.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-16T17:38:19Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "d41ba698d8e393e6",
+      "title": "About That Coinbase 4% Cashback Credit Card",
+      "summary": "The Coinbase One Card offers up to 4% cashback on purchase, up to $10k per month.",
+      "url": "https://www.doctorofcredit.com/about-that-coinbase-4-cashback-credit-card/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-16T17:00:15Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "6d6289616ab87be3",
+      "title": "American Express Promises A \u2018New Era\u2019 For Its Elusive Black Card In 2027 \u2014 Last Time The Annual Fee Doubled To $5,000",
+      "summary": "American Express CEO Steve Squeri is telling Black Card customers that \u201ca new era of Centurion Membership\u201d begins in 2027.",
+      "url": "https://viewfromthewing.com/american-express-promises-a-new-era-for-its-elusive-black-card-in-2027-last-time-the-annual-fee-doubled-to-5000/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2019/11/IMG_3551.jpg",
+      "category": "Card Updates",
+      "publishedAt": "2026-12-16T16:58:59Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "5e58c14869ffcbfa",
+      "title": "12 Days of Rovemas: Day 3 = boosted shopping portal rates",
+      "summary": "Rove is out with a 12 Days of Rovemas promotion that includes special offers every day for 12 days.",
+      "url": "https://frequentmiler.com/12-days-of-rovemas-promotion/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Rove-Featured-Image.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T16:45:09Z",
+      "source": "Frequent Miler"
+    },
     {
       "id": "383e9730e2868857",
       "title": "American Airlines AAdvantage: How to earn and redeem rewards, elite status and more",
@@ -37,7 +307,7 @@
       "summary": "American Airlines is introducing a new Silverbird status before Gold at just 10,000 Loyalty Points and giving it to customers with even its\u2026",
       "url": "https://viewfromthewing.com/american-airlines-overhauls-aadvantage-for-2027-credit-cards-get-you-status-non-elites-earn-40-fewer-miles/",
       "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2025/12/20251211_161521.jpg",
-      "category": "Tips",
+      "category": "Deals",
       "publishedAt": "2026-12-16T14:00:59Z",
       "source": "View from the Wing"
     },
@@ -59,6 +329,16 @@
       "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2026/01/American-Flagship-Lounge-Philadelphia-10.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
       "category": "News",
       "publishedAt": "2026-12-16T14:00:00Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "cfc42df7ad422f60",
+      "title": "New American AAdvantage Million Miler Rewards: Loyalty Points, Status Gifting",
+      "summary": "American now lets Million Milers choose between bonus miles, upgrades, gifted elite status or up to 200,000 Loyalty Points at each mileston\u2026",
+      "url": "https://onemileatatime.com/news/american-aadvantage-million-miler-rewards-loyalty-points-status-gifting/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2026/08/American-Flagship-Suite-Preferred-5.jpg?width=1200&quality=75&height=800&aspect_ratio=3%3A2",
+      "category": "Deals",
+      "publishedAt": "2026-12-16T13:59:30Z",
       "source": "One Mile at a Time"
     },
     {
@@ -130,16 +410,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-15T23:51:37Z",
       "source": "AwardWallet"
-    },
-    {
-      "id": "5e58c14869ffcbfa",
-      "title": "12 Days of Rovemas: Day 2 = boosted gift card earning rates",
-      "summary": "Rove is out with a 12 Days of Rovemas promotion that includes special offers every day for 12 days.",
-      "url": "https://frequentmiler.com/12-days-of-rovemas-promotion/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Rove-Featured-Image.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T23:46:35Z",
-      "source": "Frequent Miler"
     },
     {
       "id": "41ad889cf7f2595b",
@@ -229,276 +499,6 @@
       "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/09/Citi-Dividend-5-categories-Q4-2026.jpg",
       "category": "Deals",
       "publishedAt": "2026-12-15T19:45:04Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "7afc064737807572",
-      "title": "Marriott Bonvoy Citi Offer: Get $30 back on $300",
-      "summary": "There\u2019s the return of a targeted Citi Merchant Offer out for Marriott Bonvoy which gives a fixed $30 statement credit on a single transacti\u2026",
-      "url": "https://frequentmiler.com/marriott-bonvoy-citi-offer-get-10-back-on-300/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2016/09/St-Regis-Princeville.png",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T18:45:35Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "edd838b7f599b406",
-      "title": "You Can Now Earn AAdvantage Miles and Loyalty Points on DoorDash Orders \u2014 Here\u2019s How",
-      "summary": "American Airlines and DoorDash have just announced a surprising partnership that lets you earn AAdvantage\u00ae miles on DoorDash orders of $20\u2026",
-      "url": "https://awardwallet.com/news/american-aadvantage/american-airlines-doordash-partnership/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-15T18:00:57Z",
-      "source": "AwardWallet"
-    },
-    {
-      "id": "b3cbe8f277ce982f",
-      "title": "Who should (and who shouldn\u2019t) get the Amex Gold?",
-      "summary": "The Amex Gold is one of the best cards for spending on food.",
-      "url": "https://thepointsguy.com/credit-cards/who-should-get-amex-gold-card/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2023/06/Woman-using-credit-card-with-smart-phone_Yana-Iskayeva.jpg",
-      "category": "Tips",
-      "publishedAt": "2026-12-15T18:00:56Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "52a501e17c7fc263",
-      "title": "Office Depot/OfficeMax: Buy $300+ Visa Gift Cards, Save $15",
-      "summary": "Office Depot and OfficeMax stores have returned with their profitable gift card deal on Visa gift cards through December 19, 2026.",
-      "url": "https://frequentmiler.com/office-depot-officemax-visa-gift-cards/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2022/03/Untitled-design-42.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T17:45:35Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "e122ce31a2d8bf81",
-      "title": "American Airlines & DoorDash Launch Partnership: Earn 1x AA Miles On $20+ Orders",
-      "summary": "American Airlines and DoorDash announced a partnership today whereby you can earn 1 AAdvantage mile and 1 AAdvantage Loyalty Point per $1 s\u2026",
-      "url": "https://www.doctorofcredit.com/american-airlines-doordash-launch-partnership-earn-1x-aa-miles-on-20-orders/",
-      "thumbnailUrl": null,
-      "category": "News",
-      "publishedAt": "2026-12-15T17:23:40Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "29ba3eb772f17000",
-      "title": "PNC Cash Rewards Visa: $250 Sign Up Bonus [Select States]",
-      "summary": "PNC has increased the signup bonus on the Cash Rewards Visa card to $200 after $1,000 spend (previously $100).",
-      "url": "https://www.doctorofcredit.com/pnc-cash-rewards-visa-200-sign-up-bonus-double-cashback-first-year-select-states/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-15T17:00:42Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "c87ca7d44fb96820",
-      "title": "Breeze Airways promo: Save 25% on round trip base fares with promo code CHANGE",
-      "summary": "Breeze Airways is out with another new airfare deal, this time giving a 25% discount on round-trip base fares when using promo code CHANGE.",
-      "url": "https://frequentmiler.com/breeze-airways-promo/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2023/08/Breeze-Airways-airplane.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T16:45:35Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "06e0468057a68d84",
-      "title": "Deal alert: Fly lie-flat to Europe for just 45,000 miles",
-      "summary": "Fly Air France or KLM business class to Europe from 45,000 Flying Blue miles one-way, plus taxes and fees.",
-      "url": "https://thepointsguy.com/deals/europe-business-class-45000-miles-flying-blue/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2023/07/20230717_Paris-ERosen_Air-France-business-class-cabin-1.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T16:40:57Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "0d40820dd1528a98",
-      "title": "U.S. Bank Offer: Walmart.com, Get 5%-10% Cashback (Max $8 Cashback)",
-      "summary": "Chase Offers: Get 5% back on your Walmart.com purchases, up to $7.50 cashback.",
-      "url": "https://www.doctorofcredit.com/chase-offers-walmart-com-get-5-cashback-max-7-50/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-15T16:30:44Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "577f376dc88a2d75",
-      "title": "American Airlines AAdvantage members can now earn miles on DoorDash orders",
-      "summary": "Link your American Airlines AAdvantage and DoorDash accounts to earn 1 mile per dollar spent on qualifying delivery orders over $20.",
-      "url": "https://thepointsguy.com/news/american-airlines-aadvantage-doordash-partnership/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2025/09/DoorDash-Newsletter-Sponsorship-Image-9.7.25.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T16:30:11Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "ba2110ff103fa8fe",
-      "title": "The best credit card welcome bonuses of December 2026",
-      "summary": "Make sure these elevated and limited-time credit card offers are on your radar this month, or you could end up missing out.",
-      "url": "https://thepointsguy.com/credit-cards/limited-time-card-offers/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2023/03/young-woman-sitting-outside-holding-cellphone_d3sign.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T16:00:21Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "9e1f2386f442d51b",
-      "title": "Get $200 back on Virgin Atlantic flights with new Amex Offer",
-      "summary": "Update 12/15/26: This Virgin Atlantic Amex Offer was due to end on December 13, but has been extended through December 31.",
-      "url": "https://frequentmiler.com/get-200-back-on-virgin-atlantic-flights-with-new-amex-offer/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/03/Virgin-Atlantic-App.jpg",
-      "category": "Card Updates",
-      "publishedAt": "2026-12-15T15:46:38Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "07b0ff4cfcfdcfda",
-      "title": "IHG Selling Elite Qualifying Points: Is Buying Diamond Status Worth It?",
-      "summary": "IHG One Rewards is selling elite qualifying points through December 30, letting some members buy Diamond status for about $800.",
-      "url": "https://onemileatatime.com/deals/buy-ihg-elite-qualifying-points/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2019/04/InterContinental-Ljubljana-Pool.jpg?width=1200&quality=75&height=800&aspect_ratio=3%3A2",
-      "category": "Tips",
-      "publishedAt": "2026-12-15T15:10:55Z",
-      "source": "One Mile at a Time"
-    },
-    {
-      "id": "6321be72964efa27",
-      "title": "Chase Freedom Flex Categories: How To Earn 5x Points For Q1 2027",
-      "summary": "The Chase Freedom Flex offers 5x points on rotating quarterly categories.",
-      "url": "https://onemileatatime.com/reviews/credit-cards/chase/chase-freedom-flex-bonus-categories/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2020/07/Road-Trip-21.jpg?width=1200&quality=75&height=763&aspect_ratio=1200%3A763",
-      "category": "Tips",
-      "publishedAt": "2026-12-15T14:46:10Z",
-      "source": "One Mile at a Time"
-    },
-    {
-      "id": "94dc8a1f57f80c30",
-      "title": "Save 15% on IHG award stays at new hotels",
-      "summary": "For the last few years, IHG has been offering a 15% discount on award stays at new and recently refreshed properties, with different hotels\u2026",
-      "url": "https://frequentmiler.com/15-percent-off-ihg-new-hotels/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/01/IHG-15-off-new-hotels-award-stays.jpg",
-      "category": "Card Updates",
-      "publishedAt": "2026-12-15T14:45:21Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "4f6eea39ff450a13",
-      "title": "American Airlines Offers 2,000 Miles To Try DoorDash \u2014 Plus Elite Status Credit For Deliveries",
-      "summary": "American Airlines is offering 2,000 bonus miles to new DoorDash customers.",
-      "url": "https://viewfromthewing.com/american-airlines-offers-2000-miles-to-try-doordash-plus-elite-status-credit-for-deliveries/",
-      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/12/delivery-burger-and-fries.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T14:00:48Z",
-      "source": "View from the Wing"
-    },
-    {
-      "id": "176bd0d80716a384",
-      "title": "A guide to Capital One Business Venture cards",
-      "summary": "Capital One offers three Venture business cards with varying fees, rewards and travel perks.",
-      "url": "https://thepointsguy.com/credit-cards/capital-one-venture-business-cards/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2025/08/Business-owner-and-colleague-discussing-in-conference-room_Thomas-Barwick.jpg",
-      "category": "Tips",
-      "publishedAt": "2026-12-15T14:00:15Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "d18351e0328355db",
-      "title": "American Airlines & DoorDash launch partnership: Earn 1 mile per $1 when spending $20+",
-      "summary": "American Airlines has launched a new partnership with DoorDash, offering one bonus AAdvantage mile for every dollar spent with DoorDash on\u2026",
-      "url": "https://frequentmiler.com/american-airlines-doordash-launch-partnership-earn-1-mile-per-1-when-spending-20/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/American-Airlines-DoorDash-partnership.jpg",
-      "category": "News",
-      "publishedAt": "2026-12-15T13:45:52Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "6c19466f9f8573eb",
-      "title": "Chase Freedom Q1 2027 categories: Earn 5% cash back on groceries and streaming, plus a sneak peek at Q2",
-      "summary": "You won't want to miss out on a single point \u2014 or cent of cash back \u2014 on your spending.",
-      "url": "https://thepointsguy.com/credit-cards/activate-chase-freedom-5x-earnings/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2021/07/Shopping_Tom-Werner.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-15T13:12:59Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "cf5deeb7bf939d3a",
-      "title": "Chase Unveils New 5% Cash Back Categories for Q1 2027: What They Are and How To Activate",
-      "summary": "Registration is now open for a new batch of bonus categories on the Chase Freedom Flex\u00ae and Chase Freedom\u00ae.",
-      "url": "https://awardwallet.com/credit-cards/chase-ultimate-rewards/chase-freedom-categories/",
-      "thumbnailUrl": null,
-      "category": "Card Updates",
-      "publishedAt": "2026-12-15T13:00:02Z",
-      "source": "AwardWallet"
-    },
-    {
-      "id": "afcecf12dafe076f",
-      "title": "Earn 1,000 Bonus Points and Enter To Win 3 Million Points After Linking Your Marriott and Uber Accounts",
-      "summary": "Marriott and Uber have teamed up again to offer bonus Marriott Bonvoy\u00ae points to members who link their accounts.",
-      "url": "https://awardwallet.com/news/marriott-bonvoy/uber-partnership/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-14T23:51:44Z",
-      "source": "AwardWallet"
-    },
-    {
-      "id": "424c768ab470cc92",
-      "title": "Do you have tips for finding Aeroplan award availability to Asia? | Question of the Week Ep25 | 12-14-26",
-      "summary": "Do you have tips for finding Aeroplan award availability to Asia?",
-      "url": "https://frequentmiler.com/do-you-have-tips-for-finding-aeroplan-award-availability-to-asia-question-of-the-week-ep25-12-14-26/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Do-you-have-tips-for-finding-Aeroplan-award-availability-to-Asia-2-1.jpg",
-      "category": "Tips",
-      "publishedAt": "2026-12-14T23:45:05Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "ead9bc24251616ba",
-      "title": "American Express Launches ChatGPT Integration For Finding & Enrolling In Amex Offers",
-      "summary": "American Express announced the launch of a ChatGPT plugin for finding and enrolling in Amex Offers.",
-      "url": "https://www.doctorofcredit.com/american-express-launches-chatgpt-integration-for-finding-enrolling-in-amex-offers/",
-      "thumbnailUrl": null,
-      "category": "Card Updates",
-      "publishedAt": "2026-12-14T23:34:52Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "f970dfce1e00a767",
-      "title": "United unveils gorgeous new SFO lounge featuring its biggest outdoor terrace yet",
-      "summary": "United Airlines will open a new airport lounge Tuesday at San Francisco International Airport (SFO), featuring a 4,000 square-foot outdoor\u2026",
-      "url": "https://thepointsguy.com/news/united-airlines-club-san-francisco-outdoor-terrace/",
-      "thumbnailUrl": "https://runway-media-production.global.ssl.fastly.net/us/originals/2026/12/united-club-sfo-13.jpeg",
-      "category": "News",
-      "publishedAt": "2026-12-14T23:21:00Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "5349169fa0ef0e38",
-      "title": "Amex Gold Vs. Chase Sapphire Preferred: Which Should You Get?",
-      "summary": "The Amex Gold wins on food, with 4x at restaurants and U.S.",
-      "url": "https://onemileatatime.com/reviews/credit-cards/amex-gold-vs-chase-sapphire-preferred-comparison/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2025/11/SWISS-Senses-Business-Class-A350-2.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
-      "category": "Tips",
-      "publishedAt": "2026-12-14T23:17:38Z",
-      "source": "One Mile at a Time"
-    },
-    {
-      "id": "4be528940259048e",
-      "title": "How Amex\u2019s \u201cOnce In A Lifetime\u201d Welcome Offer Rule Actually Works",
-      "summary": "Amex welcome offers are generally once in a lifetime, but the rule may not be as strict as it sounds.",
-      "url": "https://onemileatatime.com/reviews/credit-cards/american-express/amex-lifetime-rule/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2018/10/Amex-Credit-Cards.jpeg?width=1200&quality=75&height=745&aspect_ratio=240%3A149",
-      "category": "Deals",
-      "publishedAt": "2026-12-14T23:08:07Z",
-      "source": "One Mile at a Time"
-    },
-    {
-      "id": "58a8d2e33fc59296",
-      "title": "Easy free 100 AA miles for some, or maybe more (check your promotions)",
-      "summary": "A few days ago, American Airlines launched a year-end promotion whereby some members will find a targeted offer in their American Airlines\u2026",
-      "url": "https://frequentmiler.com/easy-free-100-aa-miles-for-some-or-maybe-more-check-your-promotions/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2023/11/American-Airlines-Featured-Image-3.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-14T22:45:18Z",
       "source": "Frequent Miler"
     }
   ]
