@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-17T04:55:30Z",
+  "updatedAt": "2026-12-17T12:31:26Z",
   "articles": [
+    {
+      "id": "815a560b17d5d123",
+      "title": "Rove\u2019s Turkish Airlines Transfer Bonus Can Turn 43,400 Miles Into A Business Class Award To Istanbul",
+      "summary": "Rove is offering everyone at least 50% more miles on transfers to Turkish Airlines Miles&Smiles through 11:59 p.m.",
+      "url": "https://viewfromthewing.com/roves-turkish-airlines-transfer-bonus-can-turn-43400-miles-into-a-business-class-award-to-istanbul/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/12/45073a9f6cd1.webp",
+      "category": "Deals",
+      "publishedAt": "2026-12-17T11:00:16Z",
+      "source": "View from the Wing"
+    },
     {
       "id": "17b7de3ecee596a6",
       "title": "Current Amex Offers",
@@ -272,16 +282,6 @@
       "source": "View from the Wing"
     },
     {
-      "id": "d41ba698d8e393e6",
-      "title": "About That Coinbase 4% Cashback Credit Card",
-      "summary": "The Coinbase One Card offers up to 4% cashback on purchase, up to $10k per month.",
-      "url": "https://www.doctorofcredit.com/about-that-coinbase-4-cashback-credit-card/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-16T17:00:15Z",
-      "source": "Doctor of Credit"
-    },
-    {
       "id": "6d6289616ab87be3",
       "title": "American Express Promises A \u2018New Era\u2019 For Its Elusive Black Card In 2027 \u2014 Last Time The Annual Fee Doubled To $5,000",
       "summary": "American Express CEO Steve Squeri is telling Black Card customers that \u201ca new era of Centurion Membership\u201d begins in 2027.",
@@ -412,16 +412,6 @@
       "source": "AwardWallet"
     },
     {
-      "id": "43551f951377ac17",
-      "title": "Rove Adds 20,000 Restaurants Where You Can Earn Points \u2014 10 Miles Per Dollar Through December 30",
-      "summary": "Rove is adding points-earning at 20,000 restaurants, and through December 30 they\u2019re offering 10 miles per dollar.",
-      "url": "https://viewfromthewing.com/rove-adds-20000-restaurants-where-you-can-earn-points-10-miles-per-dollar-through-december-30/",
-      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2018/12/20181219_115204.jpg",
-      "category": "Card Updates",
-      "publishedAt": "2026-12-16T11:00:05Z",
-      "source": "View from the Wing"
-    },
-    {
       "id": "be70e155f655b2e4",
       "title": "SimplyMiles: Earn 930 AA miles + 930 Loyalty Points on a $200+ Sixt rental",
       "summary": "There are several travel-related SimplyMiles offers right now.",
@@ -500,6 +490,16 @@
       "category": "Deals",
       "publishedAt": "2026-12-15T20:45:38Z",
       "source": "Frequent Miler"
+    },
+    {
+      "id": "c5d184172d396d2f",
+      "title": "Amex Business Platinum statement credits: What they are and how to use them",
+      "summary": "Learn how to maximize the Amex Business Platinum's statement credits, from hotel stays and airline fees to Dell, Adobe and everyday busines\u2026",
+      "url": "https://thepointsguy.com/credit-cards/amex-business-platinum-credits/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/3e240489402d400ef5ee7d1d04b72d5220ef1291-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Tips",
+      "publishedAt": "2026-12-15T20:00:51Z",
+      "source": "The Points Guy"
     }
   ]
 }
