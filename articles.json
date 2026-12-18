@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-18T04:17:37Z",
+  "updatedAt": "2026-12-18T12:06:30Z",
   "articles": [
+    {
+      "id": "00179feb79e898b6",
+      "title": "How To Use The Chase Offers Program To Save Money On Purchases",
+      "summary": "Chase Offers lets cardmembers earn statement credits at select retailers.",
+      "url": "https://onemileatatime.com/reviews/credit-cards/chase/chase-offers/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2022/07/Hyatt-Regency-Orlando-Airport-16.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
+      "category": "Tips",
+      "publishedAt": "2026-12-18T11:51:16Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "c711b5ab50514879",
+      "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
+      "summary": "Rove is offering three limited-time bonuses to popular loyalty programs.",
+      "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-18T11:10:03Z",
+      "source": "AwardWallet"
+    },
+    {
+      "id": "05bb5cbb543482d4",
+      "title": "Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines",
+      "summary": "Rove members can get 50% to 65% transfer bonuses to Turkish Miles&Smiles and Japan Airlines Mileage Bank through Dec.",
+      "url": "https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/2702176cad9478c50e06fbe0db441351f770cd3e-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Deals",
+      "publishedAt": "2026-12-18T11:01:23Z",
+      "source": "The Points Guy"
+    },
+    {
+      "id": "b10f084d6472a77f",
+      "title": "Rove\u2019s Japan Airlines Bonus Can Get You To Tokyo In Business Class For 36,700 Miles",
+      "summary": "Rove\u2019s Japan Airlines transfer bonus is 50% for members and Golds, 60% for Platinums and 65% for Diamonds.",
+      "url": "https://viewfromthewing.com/roves-japan-airlines-bonus-can-get-you-to-tokyo-in-business-class-for-36700-miles/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/12/japan-airlines-first-class.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-18T11:00:49Z",
+      "source": "View from the Wing"
+    },
     {
       "id": "82e7c17184cf326f",
       "title": "World Of Hyatt Credit Card Bonus: Up To 60,000 Points Welcome Offer & History",
@@ -460,46 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-16T18:38:29Z",
       "source": "Doctor of Credit"
-    },
-    {
-      "id": "b1f1a6532ca8c900",
-      "title": "Capital One Offers: Amazon, Aldi, Chevron, Whole Foods, Trader Joe\u2019s, Circle K, Marshalls, TJMaxx \u2013 Get $5 Back on $20 Spend",
-      "summary": "Check your Capital One Offers in the login for the following offers: Get $5 back with $20 spend on Amazon.com.",
-      "url": "https://www.doctorofcredit.com/capital-one-offers-amazon-trader-joes-get-5-back-on-20-spend/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-16T18:33:00Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "262c92fe74088b2c",
-      "title": "Hyatt Brand Explorer: Earn a Free Night Award for Every Five Brands You Try",
-      "summary": "Thanks to some recent additions to Hyatt's portfolio, you can now earn up to seven free night awards simply by staying at different Hyatt b\u2026",
-      "url": "https://awardwallet.com/hotels/world-of-hyatt/hyatt-brand-explorer/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-16T18:10:03Z",
-      "source": "AwardWallet"
-    },
-    {
-      "id": "11db9471a7acfe9d",
-      "title": "9 ways to make the most of the Amex Gold Card's benefits",
-      "summary": "A guide to the Amex Gold's best perks that you can maximize for travel and dining.",
-      "url": "https://thepointsguy.com/credit-cards/maximizing-amex-gold-card/",
-      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/b5937cdded964bab0142115007053d57b3df08f0-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
-      "category": "Tips",
-      "publishedAt": "2026-12-16T18:01:09Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "0aadb575765705a6",
-      "title": "Bilt Credit Card Guide: Compare Benefits And Rewards Of All 3 Bilt Cards",
-      "summary": "Bilt now offers three Mastercard credit cards, with annual fees from $0 to $495.",
-      "url": "https://onemileatatime.com/reviews/credit-cards/bilt/bilt-credit-card-comparison/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2022/02/Qatar-Airways-787-9-Business-Class-1.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
-      "category": "Tips",
-      "publishedAt": "2026-12-16T18:00:19Z",
-      "source": "One Mile at a Time"
     }
   ]
 }
