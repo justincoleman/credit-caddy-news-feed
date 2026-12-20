@@ -1,13 +1,33 @@
 {
-  "updatedAt": "2026-12-19T20:56:33Z",
+  "updatedAt": "2026-12-20T03:56:13Z",
   "articles": [
+    {
+      "id": "936c48ea9b7989f3",
+      "title": "Citi Double Cash\u00ae Card Review: One of the Best Cards for Everyday Spending",
+      "summary": "The Citi Double Cash\u00ae Card is an excellent cash-back credit card offering 2% back on every purchase.",
+      "url": "https://awardwallet.com/credit-cards/citi-thankyou-rewards/citi-double-cash-card/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-19T23:51:39Z",
+      "source": "AwardWallet"
+    },
+    {
+      "id": "d77dc9f777929fce",
+      "title": "[Targeted] Gemini: Get $30-$760 On Prediction Markets (Requires $250-$20,000 In Trades)",
+      "summary": "Gemini is offering a bonus of 50% when you use Gemini prediction markets through September 15 at 1:59 AM ET",
+      "url": "https://www.doctorofcredit.com/targeted-gemini-50-bonus-on-prediction-markets-up-to-50/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-19T21:05:10Z",
+      "source": "Doctor of Credit"
+    },
     {
       "id": "2f086e41a4967c3d",
       "title": "Alliant Credit Union $100-$400 Checking Bonus",
       "summary": "Rakuten is offering a bonus of $100 (or 10,000 Rakuten points) when if you click through the Rakuten and open a new Alliant Credit Union Ch\u2026",
       "url": "https://www.doctorofcredit.com/rakuten-alliant-credit-union-100-10000-checking-bonus/",
       "thumbnailUrl": null,
-      "category": "Tips",
+      "category": "Deals",
       "publishedAt": "2026-12-19T20:42:06Z",
       "source": "Doctor of Credit"
     },
@@ -27,9 +47,19 @@
       "summary": "Update 12/16/26: Matching or beating all time highs: $300 on Strata Elite, $225 on Double Cash, Strata Premier, and Strata.",
       "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
       "thumbnailUrl": null,
-      "category": "Deals",
+      "category": "Card Updates",
       "publishedAt": "2026-12-19T19:22:01Z",
       "source": "Doctor of Credit"
+    },
+    {
+      "id": "fc6c656d6494fb84",
+      "title": "Rewards Credit Cards In A Nutshell: What The Biggest Ones Are Actually Good For (And Where They Fall Short)",
+      "summary": "The biggest rewards credit cards are easier to understand when you strip them down to what they actually do best.",
+      "url": "https://viewfromthewing.com/rewards-credit-cards-in-a-nutshell-what-the-biggest-ones-are-actually-good-for-and-where-they-fall-short/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2025/07/card-and-cash.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-19T19:04:44Z",
+      "source": "View from the Wing"
     },
     {
       "id": "414d23d35e2a5e9c",
@@ -412,16 +442,6 @@
       "source": "Frequent Miler"
     },
     {
-      "id": "d73898344dd264b5",
-      "title": "Frontier Companion Travel Benefit: How It Works, How To Earn It, and What You Save",
-      "summary": "Frontier's companion travel benefit is worth considering, especially if you frequently fly with a friend or family member.",
-      "url": "https://awardwallet.com/news/airlines/frontier-companion-pass/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-17T21:10:02Z",
-      "source": "AwardWallet"
-    },
-    {
       "id": "14aa5f5049a856bc",
       "title": "PayRewards adds JetBlue as a transfer partner with a 40% bonus",
       "summary": "PayRewards is a service, like Melio, that lets you pay business expenses by credit card for a 2.9% fee.",
@@ -480,26 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-17T17:50:44Z",
       "source": "Frequent Miler"
-    },
-    {
-      "id": "1f87acbb6fb2124d",
-      "title": "World Of Hyatt Business Card Bonus: 70K Points Welcome Offer & History",
-      "summary": "The World of Hyatt Business Card is offering 70,000 points after $7,000 spend, up from 60,000.",
-      "url": "https://onemileatatime.com/deals/hyatt-business-card-bonus/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2022/03/Alila-Jabal-Akhdar-92.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
-      "category": "Deals",
-      "publishedAt": "2026-12-17T17:44:56Z",
-      "source": "One Mile at a Time"
-    },
-    {
-      "id": "4e7ede5815f88ac7",
-      "title": "Is The Chase Sapphire Reserve Business Worth It?",
-      "summary": "The Sapphire Reserve for Business has a $795 fee and a welcome bonus I value at $3,400.",
-      "url": "https://onemileatatime.com/reviews/credit-cards/chase/chase-sapphire-reserve-business-worth-it/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2025/03/Park-Hyatt-Niseko-80.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
-      "category": "Deals",
-      "publishedAt": "2026-12-17T16:32:04Z",
-      "source": "One Mile at a Time"
     }
   ]
 }
