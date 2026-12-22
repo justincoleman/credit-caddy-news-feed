@@ -1,13 +1,53 @@
 {
-  "updatedAt": "2026-12-22T00:07:53Z",
+  "updatedAt": "2026-12-22T13:37:05Z",
   "articles": [
+    {
+      "id": "af1b4ac1bf4bf400",
+      "title": "How to maximize benefits with the American Express Platinum",
+      "summary": "The Amex Platinum is packed with travel benefits, including an airline fee credit, hotel elite status and lounge access.",
+      "url": "https://thepointsguy.com/credit-cards/maximizing-amex-platinum/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/747cda2179000cd829bd12818a2c4d615cb1a462-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Tips",
+      "publishedAt": "2026-12-22T13:01:28Z",
+      "source": "The Points Guy"
+    },
+    {
+      "id": "01fd78bf0a9d859b",
+      "title": "Buy Lufthansa Miles & More Miles With 60% Bonus (1.32 Cents Each): Worth It?",
+      "summary": "Lufthansa Miles & More is offering a 60% bonus on mileage bundles.",
+      "url": "https://onemileatatime.com/deals/buy-lufthansa-miles/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2020/08/Lufthansa-A320neo-Frankfurt.jpg?width=1200&quality=75&height=669&aspect_ratio=400%3A223",
+      "category": "Deals",
+      "publishedAt": "2026-12-22T11:12:39Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "8d9702e474487232",
+      "title": "Rakuten: Signup For SoFi Invest & Get $150/15,000 MR Points",
+      "summary": "Update 12/12/26: Back to $150.",
+      "url": "https://www.doctorofcredit.com/swagbucks-signup-for-sofi-invest-get-75-bonus-100-deposit-required/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-22T01:20:38Z",
+      "source": "Doctor of Credit"
+    },
+    {
+      "id": "8b700e4269742f15",
+      "title": "Air India seems to be blocking United award access",
+      "summary": "Air India Maharaja Club seems to be blocking access to Star Alliance awards for domestic travel on United Airlines.",
+      "url": "https://frequentmiler.com/air-india-seems-to-be-blocking-united-award-access/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/05/Air-India-Maharaja-Club-scaled.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-22T00:45:42Z",
+      "source": "Frequent Miler"
+    },
     {
       "id": "34c6187f06f71e6b",
       "title": "Best Credit Cards To Earn Avios: Airline Cards vs. Transferable Points",
       "summary": "Credit cards that earn Avios offer valuable airline-specific perks, from companion tickets to flight discounts and elite status.",
       "url": "https://awardwallet.com/credit-cards/airlines/best-avios-credit-card/",
       "thumbnailUrl": null,
-      "category": "Tips",
+      "category": "Deals",
       "publishedAt": "2026-12-21T23:51:21Z",
       "source": "AwardWallet"
     },
@@ -262,16 +302,6 @@
       "source": "The Points Guy"
     },
     {
-      "id": "71691619d2c5dfaa",
-      "title": "United Airlines Is Working To Let You \u2018Pay By Bank\u2019 To Buy Tickets",
-      "summary": "United Airlines is working on letting U.S.",
-      "url": "https://viewfromthewing.com/united-airlines-is-working-to-let-you-pay-by-bank-to-buy-tickets/",
-      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2018/09/20180809_142205.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-21T12:04:58Z",
-      "source": "View from the Wing"
-    },
-    {
       "id": "659037f0b75d3659",
       "title": "12 Days of Rovemas: Earn Bonus Miles With Travel Brands, Transfer Bonuses, and More",
       "summary": "Rove has officially launched the 12 Days of Rovemas.",
@@ -470,36 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-19T20:00:50Z",
       "source": "The Points Guy"
-    },
-    {
-      "id": "88810e60a8871a57",
-      "title": "Rakuten Adds More Citi Cards To Portal (Up To $325)",
-      "summary": "Update 12/16/26: Matching or beating all time highs: $300 on Strata Elite, $225 on Double Cash, Strata Premier, and Strata.",
-      "url": "https://www.doctorofcredit.com/rakuten-adds-more-citi-cards-to-portal/",
-      "thumbnailUrl": null,
-      "category": "Card Updates",
-      "publishedAt": "2026-12-19T19:22:01Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "414d23d35e2a5e9c",
-      "title": "(Extended) Air France/KLM Amex Offer: Spend $1,500 & get $150 back",
-      "summary": "Update 12/19/26: This Air France/KLM Amex Offer has been extended through December 31, 2026 if you haven\u2019t used it yet.",
-      "url": "https://frequentmiler.com/air-france-klm-amex-offer-spend-1500-get-150-back/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/11/KLM-airplane-Flying-Blue.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-19T13:45:44Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "e2c6f9f5e590fdf5",
-      "title": "Beating the credit card surcharge, how Carrie flew private jet-style for $116, the Bonvoyed awards and more (Week in Review)",
-      "summary": "The other day, I discovered that our minivan doors were frozen shut.",
-      "url": "https://frequentmiler.com/beating-the-credit-card-surcharge-how-carrie-flew-private-jet-style-for-116-the-bonvoyed-awards-and-more-week-in-review/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/10/wp-1790916288482-scaled.jpg",
-      "category": "Tips",
-      "publishedAt": "2026-12-19T12:45:49Z",
-      "source": "Frequent Miler"
     }
   ]
 }
