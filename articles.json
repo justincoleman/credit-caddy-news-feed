@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-23T05:02:53Z",
+  "updatedAt": "2026-12-23T13:13:59Z",
   "articles": [
+    {
+      "id": "87188686145eb08a",
+      "title": "American Airlines Pilots Will Vote To Ditch Their Union \u2014 Delta And United Pilots Are Already The Winners",
+      "summary": "American Airlines pilots will vote early next year on joining the same union that represents pilots at Delta and United.",
+      "url": "https://viewfromthewing.com/american-airlines-pilots-will-vote-to-ditch-their-union-delta-and-united-pilots-are-already-the-winners/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/06/american-airlines-pilot-boeing-787-8.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-23T12:04:50Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "82b5611052629f6e",
+      "title": "Chase Sapphire Lounge Locations, Hours, Access Rules, & Amenities: Complete Guide",
+      "summary": "Chase now operates nine Chase Sapphire Lounges by The Club across the US, with more on the way.",
+      "url": "https://onemileatatime.com/guides/chase-sapphire-lounges/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2023/12/Chase-Sapphire-Lounge-Hong-Kong-35.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
+      "category": "News",
+      "publishedAt": "2026-12-23T09:31:25Z",
+      "source": "One Mile at a Time"
+    },
     {
       "id": "153dba8997301ffa",
       "title": "Turkish Airlines Chase Offer: Get $50 back when spending $1,000",
@@ -480,26 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-21T02:45:46Z",
       "source": "Frequent Miler"
-    },
-    {
-      "id": "a99c977d88c864e0",
-      "title": "Staples: 100% Back In Points On Battery Purchases Up To $40",
-      "summary": "Staples is offering 100% back in Staples rewards on battery purchases up to $40",
-      "url": "https://www.doctorofcredit.com/staples-in-store-only-100-back-in-points-on-battery-purchases-up-to-40/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-21T01:44:47Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "3b2d999b9d0291ef",
-      "title": "Best Chase Credit Card Combinations: From Simple 2-Card Setups to 5-Card Power Combos",
-      "summary": "Looking to earn Chase Ultimate Rewards points quickly in order to maximize your premium airline and hotel redemptions?",
-      "url": "https://awardwallet.com/credit-cards/chase-ultimate-rewards/chase-rewards-card-combo/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-20T23:51:41Z",
-      "source": "AwardWallet"
     }
   ]
 }
