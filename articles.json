@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-24T05:10:35Z",
+  "updatedAt": "2026-12-24T13:23:48Z",
   "articles": [
+    {
+      "id": "40eeb0b818bfda85",
+      "title": "Check your Marriott Bonvoy account: You could earn 2 free nights after just 2 stays",
+      "summary": "Check your Marriott Bonvoy account for a targeted promotion offering two 35,000-point free night awards after two qualifying paid stays.",
+      "url": "https://thepointsguy.com/news/marriott-bonvoy-targeted-two-free-nights-promotion/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/2670f1cfa9fb520398bfcb976b63f845a5e80dd5-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Deals",
+      "publishedAt": "2026-12-24T12:01:14Z",
+      "source": "The Points Guy"
+    },
     {
       "id": "5ce4dbde4b780ff1",
       "title": "New ways to save on gas: DoorDash DashPass & BofA Rewards",
@@ -160,16 +170,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-23T13:45:03Z",
       "source": "Frequent Miler"
-    },
-    {
-      "id": "87188686145eb08a",
-      "title": "American Airlines Pilots Will Vote To Ditch Their Union \u2014 Delta And United Pilots Are Already The Winners",
-      "summary": "American Airlines pilots will vote early next year on joining the same union that represents pilots at Delta and United.",
-      "url": "https://viewfromthewing.com/american-airlines-pilots-will-vote-to-ditch-their-union-delta-and-united-pilots-are-already-the-winners/",
-      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/06/american-airlines-pilot-boeing-787-8.jpg",
-      "category": "Tips",
-      "publishedAt": "2026-12-23T12:04:50Z",
-      "source": "View from the Wing"
     },
     {
       "id": "659037f0b75d3659",
