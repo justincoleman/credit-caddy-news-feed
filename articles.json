@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-23T22:38:17Z",
+  "updatedAt": "2026-12-24T05:10:35Z",
   "articles": [
+    {
+      "id": "5ce4dbde4b780ff1",
+      "title": "New ways to save on gas: DoorDash DashPass & BofA Rewards",
+      "summary": "There are a couple of new ways to save when filling up at the gas station: DoorDash DashPass and Bank of America\u2019s BofA Rewards.",
+      "url": "https://frequentmiler.com/new-ways-to-save-on-gas-doordash-dashpass-bofa-rewards/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/DoorDash-DashPass-gas-savings.jpg",
+      "category": "Card Updates",
+      "publishedAt": "2026-12-24T00:45:47Z",
+      "source": "Frequent Miler"
+    },
     {
       "id": "836e2206d0105239",
       "title": "American Airlines Rental Car Promotion: Save Up to 35% and Earn Up to 1200 Bonus Miles",
@@ -160,6 +170,16 @@
       "category": "Tips",
       "publishedAt": "2026-12-23T12:04:50Z",
       "source": "View from the Wing"
+    },
+    {
+      "id": "659037f0b75d3659",
+      "title": "12 Days of Rovemas: Earn 200 Bonus Miles With Rove Dining, Transfer Bonuses, and More",
+      "summary": "Rove has officially launched the 12 Days of Rovemas.",
+      "url": "https://awardwallet.com/news/rove-miles/12-days-of-rovemas/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-23T11:10:02Z",
+      "source": "AwardWallet"
     },
     {
       "id": "82b5611052629f6e",
@@ -402,16 +422,6 @@
       "source": "Frequent Miler"
     },
     {
-      "id": "0437f6d76ae05c80",
-      "title": "Uber One changing benefits in January 2027",
-      "summary": "Uber One has announced that benefit changes are coming in 2027, including the fact that they are ending the \u201cup to 10% off\u201d Uber Eats benef\u2026",
-      "url": "https://frequentmiler.com/uber-one-changing-benefits-in-january-2027/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/11/Uber-One-logo.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-21T22:45:56Z",
-      "source": "Frequent Miler"
-    },
-    {
       "id": "4f44a5b775b54154",
       "title": "AmEx/Chase/Wells/USB Offers: Optimum, 15% Back or up to $50 Back",
       "summary": "Chase offer: Earn 15% cash back on your new Optimum subscription when you spend $60 or more.",
@@ -490,16 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-21T18:00:04Z",
       "source": "AwardWallet"
-    },
-    {
-      "id": "e89b4d3180f883a8",
-      "title": "The best time to apply for these popular Capital One credit cards based on offer history",
-      "summary": "Want to know if a card's current offer is its best?",
-      "url": "https://thepointsguy.com/credit-cards/capital-one-best-welcome-offers/",
-      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/64516df44ca015413c78d391c2d218d999d0960a-1600x1068.jpg?w=2048&fm=jpg&q=75&fit=max",
-      "category": "Deals",
-      "publishedAt": "2026-12-21T17:00:46Z",
-      "source": "The Points Guy"
     }
   ]
 }
