@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-26T04:54:02Z",
+  "updatedAt": "2026-12-26T12:33:47Z",
   "articles": [
+    {
+      "id": "91716668dd151b6a",
+      "title": "Luxe for Less: How To Earn and Redeem Leaders Club Points",
+      "summary": "Leading Hotels of the World lets you earn and redeem points at some of the world's most unique luxury properties.",
+      "url": "https://awardwallet.com/hotels/leading-hotels-of-the-world/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-26T12:10:02Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "40fcaf177f804854",
       "title": "2026\u2019s Deal of the Year | Frequent Miler on the Air Ep389 | 12-25-26",
@@ -490,16 +500,6 @@
       "category": "Tips",
       "publishedAt": "2026-12-22T20:45:49Z",
       "source": "Frequent Miler"
-    },
-    {
-      "id": "43f19b6b87f45987",
-      "title": "Paying Tuition With Credit Cards: When It\u2019s Worth It and Which Cards Are the Most Rewarding",
-      "summary": "College tuition is a huge expense, which presents a lucrative opportunity for those looking to earn additional points, miles, or cash back\u2026",
-      "url": "https://awardwallet.com/credit-cards/pay-college-tuition-with-credit-card/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-22T20:10:02Z",
-      "source": "AwardWallet"
     }
   ]
 }
