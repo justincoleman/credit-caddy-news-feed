@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-26T21:28:12Z",
+  "updatedAt": "2026-12-27T04:41:41Z",
   "articles": [
+    {
+      "id": "26e5155e285e287d",
+      "title": "Destination by Hyatt Residences: Which Can You Actually Book With Points?",
+      "summary": "Hyatt offers more than just traditional hotels and resorts.",
+      "url": "https://awardwallet.com/hotels/world-of-hyatt/destination-hotels/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-26T23:51:04Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "fab82d28569d11a3",
       "title": "Mastercard\u00ae Gold Card\u2122 Review: Are the Luxury and Travel Benefits Worth the Huge Annual Fee?",
@@ -107,7 +117,7 @@
       "summary": "This Monday, I had big plans to leverage a whole bunch of credit card-related opportunities on a one-day adventure to pick up a single JetB\u2026",
       "url": "https://frequentmiler.com/a-weather-related-pivot-the-state-of-the-business-and-pod-the-deal-of-the-year-is-picked-and-more-week-in-review/",
       "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2025/05/Rainstorms-or-Rainbows.jpg",
-      "category": "Deals",
+      "category": "Tips",
       "publishedAt": "2026-12-26T13:58:06Z",
       "source": "Frequent Miler"
     },
@@ -200,6 +210,16 @@
       "category": "Deals",
       "publishedAt": "2026-12-25T15:01:14Z",
       "source": "The Points Guy"
+    },
+    {
+      "id": "659037f0b75d3659",
+      "title": "12 Days of Rovemas: Win 200,000 Rove Miles, Boosted Shopping Offers, and More",
+      "summary": "Rove has officially launched the 12 Days of Rovemas.",
+      "url": "https://awardwallet.com/news/rove-miles/12-days-of-rovemas/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-25T11:10:02Z",
+      "source": "AwardWallet"
     },
     {
       "id": "83758cd5be876116",
@@ -479,26 +499,6 @@
       "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/d44ea71de65d6e283b456c300b1c3df9ee6d7676-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
       "category": "Tips",
       "publishedAt": "2026-12-23T18:01:22Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "36ed4078a367c26f",
-      "title": "Amex Centurion Card (Black Card): Cost, Benefits, And Is It Worth It?",
-      "summary": "The Amex Centurion Card, or Black Card, is invitation-only.",
-      "url": "https://onemileatatime.com/reviews/credit-cards/american-express/amex-centurion-card/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2023/03/Amex-Centurion-Lounge-London-Heathrow-5.jpeg?width=1200&quality=75&height=895&aspect_ratio=240%3A179",
-      "category": "Tips",
-      "publishedAt": "2026-12-23T16:42:04Z",
-      "source": "One Mile at a Time"
-    },
-    {
-      "id": "dbffa416f231cf54",
-      "title": "Brian Kelly's wallet: How I turn food purchases into first-class flights with the Amex Gold",
-      "summary": "Find out why Brian Kelly keeps the Amex Gold in his wallet, from earning bonus points on dining and groceries to redeeming rewards for luxu\u2026",
-      "url": "https://thepointsguy.com/credit-cards/brian-kelly-wallet-amex-gold-worth-it/",
-      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/a7abf11f2730e47364a3f4219a76bf5a9f5793cf-1600x1200.jpg?w=2048&fm=jpg&q=75&fit=max",
-      "category": "Deals",
-      "publishedAt": "2026-12-23T16:01:07Z",
       "source": "The Points Guy"
     }
   ]
