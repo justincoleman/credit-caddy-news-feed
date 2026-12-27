@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-27T04:41:41Z",
+  "updatedAt": "2026-12-27T12:46:12Z",
   "articles": [
+    {
+      "id": "314b77cf08d086a6",
+      "title": "American Airlines Uses Tiny Plates To Make Airport Lounge Guests Eat Less \u2014 It\u2019s Making A Mess Instead [Roundup]",
+      "summary": "American Airlines uses tiny plates in its Admirals Clubs to limit how much food passengers take.",
+      "url": "https://viewfromthewing.com/american-airlines-uses-tiny-plates-to-make-airport-lounge-guests-eat-less-its-making-a-mess-instead-roundup/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/12/admirals-club-tiny-plate.jpg",
+      "category": "News",
+      "publishedAt": "2026-12-27T12:04:20Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "f48f784cdf9e9de3",
+      "title": "Marriott Titanium Elite Status: Benefits, Shortcuts, and Whether It\u2019s Worth It",
+      "summary": "Marriott Titanium is awarded at 75 elite nights per year, and with it comes a free night certificate, United Silver status, Aeroplan 25K st\u2026",
+      "url": "https://awardwallet.com/hotels/marriott-bonvoy/titanium-elite-benefits/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-27T12:00:37Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "26e5155e285e287d",
       "title": "Destination by Hyatt Residences: Which Can You Actually Book With Points?",
@@ -242,16 +262,6 @@
       "source": "Frequent Miler"
     },
     {
-      "id": "d357a7300ddd7dfa",
-      "title": "Alaska Airlines Airline Partners: Where You Can Earn and Redeem Atmos Points",
-      "summary": "Alaska Airlines and Hawaiian Airlines have an extensive network of airline partners, opening up a world of opportunities to earn and redeem\u2026",
-      "url": "https://awardwallet.com/airlines/alaska-atmos-rewards/alaska-airline-partners/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-24T23:49:44Z",
-      "source": "AwardWallet"
-    },
-    {
       "id": "8e98e874d335b6f1",
       "title": "Refer friends to Marriott Bonvoy and both sides earn bonus points",
       "summary": "Marriott Bonvoy offers a referral program whereby both you and the person you refer earn bonus points when the new member signs up and stay\u2026",
@@ -490,16 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-23T18:17:53Z",
       "source": "One Mile at a Time"
-    },
-    {
-      "id": "0492ab4ac1c59621",
-      "title": "American Express Platinum: Valuable benefits and an offer as high as 175,000 bonus points",
-      "summary": "The American Express Platinum offers numerous statement credits, premium lounge access, elite hotel status and more.",
-      "url": "https://thepointsguy.com/credit-cards/amex-platinum-current-offer/",
-      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/d44ea71de65d6e283b456c300b1c3df9ee6d7676-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
-      "category": "Tips",
-      "publishedAt": "2026-12-23T18:01:22Z",
-      "source": "The Points Guy"
     }
   ]
 }
