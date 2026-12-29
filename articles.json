@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-28T15:45:17Z",
+  "updatedAt": "2026-12-29T01:32:20Z",
   "articles": [
+    {
+      "id": "713cfe9ffed810ab",
+      "title": "United Basic Economy: Rules, Fees, and How to Make It Bearable",
+      "summary": "When you just need to get from point A to point B, United Basic Economy tickets are often available at a compelling price point.",
+      "url": "https://awardwallet.com/airlines/united-mileageplus/basic-economy/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-28T23:51:06Z",
+      "source": "AwardWallet"
+    },
+    {
+      "id": "17666a2899d63438",
+      "title": "How To Fly 16 Hours Business Class To Asia For Just 68,000 Amex Points",
+      "summary": "You can fly non-stop from San Francisco to Ho Chi Minh City in a business class flat bed for 68,000 American Express points.",
+      "url": "https://viewfromthewing.com/fly-16-hours-business-class-to-asia-for-just-68000-amex-points/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/12/vietnam-airlines-business-class.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-28T22:04:05Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "3daaa393c1634bed",
+      "title": "Last Call: Buy Hilton Honors Points With a Best-Ever 120% Bonus (0.45\u00a2 Each)",
+      "summary": "Hilton Honors' best-ever 120% bonus on purchased points is ending soon!",
+      "url": "https://awardwallet.com/hotels/hilton-honors/buy-hilton-points/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-28T22:00:02Z",
+      "source": "AwardWallet"
+    },
+    {
+      "id": "01f3d8b8fdd079ab",
+      "title": "American Airlines Credit Card Temporarily Boosts Bonus To 80,000 Miles \u2014 No Annual Fee The First Year",
+      "summary": "American Airlines\u2019 Citi Platinum Select credit card has a new limited-time offer to earn 80,000 bonus miles after $3,500 in purchases in th\u2026",
+      "url": "https://viewfromthewing.com/american-airlines-credit-card-temporarily-boosts-bonus-to-80000-miles-no-annual-fee-the-first-year/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2025/12/20251211_125307.jpg",
+      "category": "Deals",
+      "publishedAt": "2026-12-28T19:04:07Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "4548e6b5049c0128",
+      "title": "There Are 92 Airport Lounges In The Works At 41 Airports \u2014 But Doubling The Seats Can Still Leave You Waiting In Line",
+      "summary": "Southwest\u2019s first five lounges alone will total about 165,000 square feet.",
+      "url": "https://viewfromthewing.com/there-are-92-airport-lounges-in-the-works-at-41-airports-but-doubling-the-seats-can-still-leave-you-waiting-in-line/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2024/03/dulles-chase-lounge.jpg",
+      "category": "News",
+      "publishedAt": "2026-12-28T16:58:23Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "ef030d8c86b7cfc3",
+      "title": "Bilt ending Rent Day bonus points after 1/1/27",
+      "summary": "Bilt Rent Day offers double points on purchases made on Bilt credit cards, up to 1,000 bonus points on the first of each month.",
+      "url": "https://frequentmiler.com/bilt-ending-rent-day-bonus-points-after-1-1-27/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/10/Bilt-crying-man.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-28T16:45:50Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "52781fbf7c20184f",
+      "title": "Bilt Credit Cards Will No Longer Offer Double Points On Rent Day",
+      "summary": "Bilt will stop offering double points on Rent Day spending after January 1, 2027.",
+      "url": "https://onemileatatime.com/news/bilt-double-points-rent-day/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2025/07/Lufthansa-Allegris-First-Class-A350-7.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
+      "category": "Deals",
+      "publishedAt": "2026-12-28T16:08:57Z",
+      "source": "One Mile at a Time"
+    },
     {
       "id": "07e5ad63e660a882",
       "title": "(Repost) Bilt is Revamping Credit Card Benefits for 2027 (Discontinuing 4% Bilt Cash for New Applicants & More)",
@@ -37,7 +107,7 @@
       "summary": "American Express ChatGPT Business credit now requires a 2 seat purchase (making it no longer free).",
       "url": "https://www.doctorofcredit.com/best-posts-last-week-5-off-amazon-negative-amex-change-more/",
       "thumbnailUrl": null,
-      "category": "Deals",
+      "category": "Card Updates",
       "publishedAt": "2026-12-28T14:00:54Z",
       "source": "Doctor of Credit"
     },
@@ -87,7 +157,7 @@
       "summary": "The Amex Business Platinum Card has a variable welcome offer of up to 300,000 Membership Rewards points.",
       "url": "https://onemileatatime.com/reviews/credit-cards/american-express/amex-business-platinum-card-bonus/",
       "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2024/04/Emirates-First-Class-Airbus-A380-17.jpeg?width=1200&quality=75&height=930&aspect_ratio=40%3A31",
-      "category": "Tips",
+      "category": "Deals",
       "publishedAt": "2026-12-28T10:33:43Z",
       "source": "One Mile at a Time"
     },
@@ -232,6 +302,16 @@
       "source": "AwardWallet"
     },
     {
+      "id": "379194bf8350ee1b",
+      "title": "(Update: Down to $100) Starlink: $150 Cash Signup Bonus & Starlink Mini for $24 Deal (Ends 12/31)",
+      "summary": "Update: The $150 referral bonus is down to $100 for each.",
+      "url": "https://www.doctorofcredit.com/starlink-150-cash-signup-bonus-75-cost-ends-12-26/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2026-12-26T23:40:31Z",
+      "source": "Doctor of Credit"
+    },
+    {
       "id": "fab82d28569d11a3",
       "title": "Mastercard\u00ae Gold Card\u2122 Review: Are the Luxury and Travel Benefits Worth the Huge Annual Fee?",
       "summary": "The Mastercard \u00ae Gold Card \u2122 has a massive annual fee, but it also offers a handful of luxury travel and lifestyle benefits to try to make\u2026",
@@ -280,16 +360,6 @@
       "category": "Tips",
       "publishedAt": "2026-12-26T16:13:29Z",
       "source": "One Mile at a Time"
-    },
-    {
-      "id": "82f02b7082202e8b",
-      "title": "102 Points and Miles Deals Ending Soon: Major Devaluations, Transfer Bonuses, and Expiring Card Credits",
-      "summary": "Over the next two weeks, 102 points and miles deals and deadlines are coming up.",
-      "url": "https://awardwallet.com/news/loyalty-program-promotions/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-26T16:10:10Z",
-      "source": "AwardWallet"
     },
     {
       "id": "ad071e2899c7978f",
@@ -422,16 +492,6 @@
       "source": "The Points Guy"
     },
     {
-      "id": "83758cd5be876116",
-      "title": "Best Credit Card Combinations For Maximizing Points: The Duos To Consider",
-      "summary": "Most people don't want a dozen cards.",
-      "url": "https://onemileatatime.com/reviews/credit-cards/best-credit-card-duos/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2018/01/New-Emirates-First-Class-1.jpg?width=1200&quality=75&height=800&aspect_ratio=3%3A2",
-      "category": "Tips",
-      "publishedAt": "2026-12-25T10:34:51Z",
-      "source": "One Mile at a Time"
-    },
-    {
       "id": "d06d0c4446ac404e",
       "title": "Thompson Palm Springs (Hyatt, Fine Hotels + Resorts\u00ae): Bottom Line Review",
       "summary": "Earlier this year, I spent a couple of days in the Palm Springs area and used some American Express Fine Hotels + Resorts credits at the Gr\u2026",
@@ -440,66 +500,6 @@
       "category": "Tips",
       "publishedAt": "2026-12-25T00:45:26Z",
       "source": "Frequent Miler"
-    },
-    {
-      "id": "8e98e874d335b6f1",
-      "title": "Refer friends to Marriott Bonvoy and both sides earn bonus points",
-      "summary": "Marriott Bonvoy offers a referral program whereby both you and the person you refer earn bonus points when the new member signs up and stay\u2026",
-      "url": "https://frequentmiler.com/refer-friends-to-marriott-bonvoy-and-both-sides-earn-bonus-points/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2025/02/Marriott-Refer-a-Friend.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-24T22:45:59Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "26488607f10edff7",
-      "title": "Capital One Offers: Get $5-$10 / 500-1,000 miles on $20 with Amazon, Lowes, Priceline, Home Depot & more",
-      "summary": "Capital One has a slew of new, very tempting merchant deals that effectively give 25%-50% back on modest purchases when you click through t\u2026",
-      "url": "https://frequentmiler.com/capital-one-offers-get-5-10-500-1000-miles-on-20-with-amazon-lowes-priceline-home-depot-more/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-140156.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-24T20:45:52Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "8ad8f54c9b3b544a",
-      "title": "(Update) Chase Aeroplan Card Refresh: 115,000 Points Bonus, $195 Annual Fee, Keeps PYB, Adds Air Canada Benefits",
-      "summary": "Update 12/24/26: Just a reminder that the 1.25% Pay Yourself Back rate is set to end on 12/31/26.",
-      "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
-      "thumbnailUrl": null,
-      "category": "Card Updates",
-      "publishedAt": "2026-12-24T19:20:15Z",
-      "source": "Doctor of Credit"
-    },
-    {
-      "id": "8c6406a8597b96d1",
-      "title": "The best time to apply for these popular American Express cards based on offer history",
-      "summary": "Not sure when to apply for your next Amex card?",
-      "url": "https://thepointsguy.com/credit-cards/american-express-best-welcome-offers/",
-      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/9b86a8902bad05daf57e9322e0bfd8e1a2188825-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
-      "category": "Tips",
-      "publishedAt": "2026-12-24T19:00:55Z",
-      "source": "The Points Guy"
-    },
-    {
-      "id": "5e58c14869ffcbfa",
-      "title": "12 Days of Rovemas: Day 11 = 30% bonus miles on gift cards",
-      "summary": "Rove is running a 12 Days of Rovemas promotion with special offers each day.",
-      "url": "https://frequentmiler.com/12-days-of-rovemas-promotion/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Rove-Gift-Cards.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-24T18:52:57Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "38596cb74bc56a9e",
-      "title": "Worth the wait: A review of the stylish new Thompson Rome",
-      "summary": "Hyatt's long-awaited Thompson Rome delivers stylish rooms, excellent Italian dining and panoramic rooftop views in the heart of the Eternal\u2026",
-      "url": "https://thepointsguy.com/hotel/reviews/thompson-rome/",
-      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/fd9c23cc1649f338533c2d54667aef4a0f5f2be4-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
-      "category": "Tips",
-      "publishedAt": "2026-12-24T18:00:27Z",
-      "source": "The Points Guy"
     }
   ]
 }
