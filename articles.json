@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-31T05:21:06Z",
+  "updatedAt": "2026-12-31T13:58:35Z",
   "articles": [
+    {
+      "id": "13f588663fa511c0",
+      "title": "Hilton Tokyo\u2019s Tiny Lounge Appetizer Goes Mega Viral, And It Gets Worse",
+      "summary": "A Hilton Tokyo Odaiba guest's post about a tiny club lounge appetizer tray has gone massively viral, and the hotel reportedly wants it dele\u2026",
+      "url": "https://onemileatatime.com/news/hilton-tokyo-tiny-lounge-appetizer-mega-viral/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2026/12/Hilton-Tokyo-Odaiba-Appetizer.jpeg?width=1200&quality=75&height=1083&aspect_ratio=400%3A361",
+      "category": "News",
+      "publishedAt": "2026-12-31T13:05:08Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "7dc45eeac4028bf7",
+      "title": "Delta And American Airlines Can Take Away Paid Upgrades On Flights You Didn\u2019t Even Change \u2014 Here\u2019s How To Avoid It",
+      "summary": "A Delta Air Lines passenger changed their return flight and lost both upgrades they'd paid for, including the one on the flight they hadn't\u2026",
+      "url": "https://viewfromthewing.com/delta-and-american-airlines-can-take-away-paid-upgrades-on-flights-you-didnt-even-change-heres-how-to-avoid-it/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2026/09/a350-1000-delta-one-suite-d1-cabin-facing-forward-highlighting-screens.jpg",
+      "category": "Tips",
+      "publishedAt": "2026-12-31T13:04:19Z",
+      "source": "View from the Wing"
+    },
+    {
+      "id": "a7c0cc2723785a00",
+      "title": "New year, new approach: How to choose your best credit card strategy for 2027",
+      "summary": "As you make your plans for the new year, don't forget to revamp your credit card strategy.",
+      "url": "https://thepointsguy.com/credit-cards/new-year-credit-card-inventory-strategies/",
+      "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/85d40debd7de0e7150def09a905e87f2549f829f-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
+      "category": "Card Updates",
+      "publishedAt": "2026-12-31T13:01:21Z",
+      "source": "The Points Guy"
+    },
+    {
+      "id": "e33787c3201f48d0",
+      "title": "Marriott Bonvoy Points Value: Based on 40,000+ Real Redemptions",
+      "summary": "Marriott Bonvoy points are worth an average of 0.93 cents apiece, based on actual redemptions by AwardWallet members.",
+      "url": "https://awardwallet.com/hotels/marriott-bonvoy/marriott-points-value/",
+      "thumbnailUrl": null,
+      "category": "Tips",
+      "publishedAt": "2026-12-31T12:00:40Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "17b7de3ecee596a6",
       "title": "Current Amex Offers",
@@ -460,46 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-28T19:04:07Z",
       "source": "View from the Wing"
-    },
-    {
-      "id": "4548e6b5049c0128",
-      "title": "There Are 92 Airport Lounges In The Works At 41 Airports \u2014 But Doubling The Seats Can Still Leave You Waiting In Line",
-      "summary": "Southwest\u2019s first five lounges alone will total about 165,000 square feet.",
-      "url": "https://viewfromthewing.com/there-are-92-airport-lounges-in-the-works-at-41-airports-but-doubling-the-seats-can-still-leave-you-waiting-in-line/",
-      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2024/03/dulles-chase-lounge.jpg",
-      "category": "News",
-      "publishedAt": "2026-12-28T16:58:23Z",
-      "source": "View from the Wing"
-    },
-    {
-      "id": "ef030d8c86b7cfc3",
-      "title": "Bilt ending Rent Day bonus points after 1/1/27",
-      "summary": "Bilt Rent Day offers double points on purchases made on Bilt credit cards, up to 1,000 bonus points on the first of each month.",
-      "url": "https://frequentmiler.com/bilt-ending-rent-day-bonus-points-after-1-1-27/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/10/Bilt-crying-man.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-28T16:45:50Z",
-      "source": "Frequent Miler"
-    },
-    {
-      "id": "52781fbf7c20184f",
-      "title": "Bilt Credit Cards Will No Longer Offer Double Points On Rent Day",
-      "summary": "Bilt will stop offering double points on Rent Day spending after January 1, 2027.",
-      "url": "https://onemileatatime.com/news/bilt-double-points-rent-day/",
-      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2025/07/Lufthansa-Allegris-First-Class-A350-7.jpeg?width=1200&quality=75&height=900&aspect_ratio=4%3A3",
-      "category": "Deals",
-      "publishedAt": "2026-12-28T16:08:57Z",
-      "source": "One Mile at a Time"
-    },
-    {
-      "id": "07e5ad63e660a882",
-      "title": "(Repost) Bilt is Revamping Credit Card Benefits for 2027 (Discontinuing 4% Bilt Cash for New Applicants & More)",
-      "summary": "Update 12/28/26: Reminder to manually opt for the Bilt Cash rewards option, if you prefer that, before 12/31/26.",
-      "url": "https://www.doctorofcredit.com/bilt-revamps-credit-card-rewards-in-2027-discontinuing-4-bilt-cash-for-new-applicants-more/",
-      "thumbnailUrl": null,
-      "category": "Card Updates",
-      "publishedAt": "2026-12-28T15:35:39Z",
-      "source": "Doctor of Credit"
     }
   ]
 }
