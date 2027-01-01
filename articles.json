@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T23:13:38Z",
+  "updatedAt": "2027-01-01T05:43:16Z",
   "articles": [
+    {
+      "id": "bc231ba3affb062c",
+      "title": "Credit Card Application Rules [2027]: Chase 5/24, Amex Lifetime, New Citi Restrictions, and More",
+      "summary": "Wondering which credit card you can apply for next?",
+      "url": "https://awardwallet.com/credit-cards/rewards-card-application-rules/",
+      "thumbnailUrl": null,
+      "category": "Card Updates",
+      "publishedAt": "2026-12-31T23:51:08Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "c8896df784ef112e",
       "title": "Atmos Rewards: Should You Earn Based on Miles, Spending, or Segments in 2027?",
@@ -490,16 +500,6 @@
       "category": "Tips",
       "publishedAt": "2026-12-29T16:04:56Z",
       "source": "AwardWallet"
-    },
-    {
-      "id": "2e301ca296bcc91d",
-      "title": "Capital One Shopping/Offers: Earn 10%/10X at Giftcards.com",
-      "summary": "Giftcards.com is once again the deal of the day for Capital One Shopping and Capital One Offers.",
-      "url": "https://frequentmiler.com/capital-one-shopping-offers-earn-10-10x-at-giftcards-com/",
-      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2026/12/Capital-One-Offers-Shopping-Giftcardsdotcom-10X.jpg",
-      "category": "Deals",
-      "publishedAt": "2026-12-29T14:45:09Z",
-      "source": "Frequent Miler"
     }
   ]
 }
