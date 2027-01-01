@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-01T05:43:16Z",
+  "updatedAt": "2027-01-01T14:38:03Z",
   "articles": [
+    {
+      "id": "6321be72964efa27",
+      "title": "Chase Freedom Flex Categories: How To Earn 5x Points For Q1 2027",
+      "summary": "Chase Freedom Flex offers 5x points on grocery stores and top streaming services in Q1 2027.",
+      "url": "https://onemileatatime.com/reviews/credit-cards/chase/chase-freedom-flex-bonus-categories/",
+      "thumbnailUrl": "https://cdn.onemileatatime.com/wp-content/uploads/2020/07/Road-Trip-21.jpg?width=1200&quality=75&height=763&aspect_ratio=1200%3A763",
+      "category": "Tips",
+      "publishedAt": "2027-01-01T13:08:04Z",
+      "source": "One Mile at a Time"
+    },
+    {
+      "id": "bf085bbb738b3b4a",
+      "title": "Earn 5% Back (or More) This Quarter Using These Credit Cards With Rotating Categories",
+      "summary": "A new calendar quarter has started!",
+      "url": "https://awardwallet.com/credit-cards/quarterly-bonus-categories/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2027-01-01T12:00:02Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "bc231ba3affb062c",
       "title": "Credit Card Application Rules [2027]: Chase 5/24, Amex Lifetime, New Citi Restrictions, and More",
@@ -372,16 +392,6 @@
       "source": "Doctor of Credit"
     },
     {
-      "id": "c9838a62ade9de93",
-      "title": "Last Call: Credit Card Statement Credits You Should Use Before December 31",
-      "summary": "Most credit card statement credits will reset on January 1.",
-      "url": "https://awardwallet.com/credit-cards/use-statement-credits/",
-      "thumbnailUrl": null,
-      "category": "Deals",
-      "publishedAt": "2026-12-29T23:51:09Z",
-      "source": "AwardWallet"
-    },
-    {
       "id": "16a62896386133a2",
       "title": "Southwest is selling elite status, but beware",
       "summary": "Southwest is currently offering some Rapid Rewards members the ability to buy elite status that\u2019s valid for all of 2027.",
@@ -490,16 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-29T16:09:55Z",
       "source": "One Mile at a Time"
-    },
-    {
-      "id": "43a8a0db6d789945",
-      "title": "United Money + Miles: Redemption Rates, Restrictions, and When It\u2019s Worth It",
-      "summary": "While redeeming MileagePlus miles for standard award tickets typically gets you the biggest bang for your buck, you can also use miles to o\u2026",
-      "url": "https://awardwallet.com/airlines/united-mileageplus/united-money-and-miles/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-29T16:04:56Z",
-      "source": "AwardWallet"
     }
   ]
 }
