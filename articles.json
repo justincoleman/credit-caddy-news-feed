@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2027-01-02T05:08:39Z",
+  "updatedAt": "2027-01-02T13:10:04Z",
   "articles": [
+    {
+      "id": "c078deba9134b9cc",
+      "title": "Full speed ahead on 2027 coupons, our team predictions, the Deal of the Year and more (Week in Review)",
+      "summary": "Happy New Year!",
+      "url": "https://frequentmiler.com/full-speed-ahead-on-2027-coupons-our-team-predictions-the-deal-of-the-year-and-more-week-in-review/",
+      "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2021/07/motorcycle-race.jpg",
+      "category": "Tips",
+      "publishedAt": "2027-01-02T12:45:24Z",
+      "source": "Frequent Miler"
+    },
+    {
+      "id": "7db739d7917aded5",
+      "title": "American Airlines First Class Passenger Says Flight Attendant Can\u2019t Pour A Beer \u2014 \u2018Just Give Me The Can\u2019 [Roundup]",
+      "summary": "An American Airlines first class passenger complains about a flight attendant\u2019s beer pour, but cabin pressure may be partly to blame.",
+      "url": "https://viewfromthewing.com/american-airlines-first-class-passenger-says-flight-attendant-cant-pour-a-beer-just-give-me-the-can-roundup/",
+      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2027/01/upscale-this-exact-photograph.jpg",
+      "category": "Deals",
+      "publishedAt": "2027-01-02T12:04:19Z",
+      "source": "View from the Wing"
+    },
     {
       "id": "a68338239a17c674",
       "title": "Flying Blue Promo Rewards: Fly U.S.-Europe From Just 18,750 Miles or 30k Miles in Premium Economy",
@@ -480,26 +500,6 @@
       "category": "Deals",
       "publishedAt": "2026-12-30T13:01:06Z",
       "source": "The Points Guy"
-    },
-    {
-      "id": "95b3103c1207bae6",
-      "title": "How to Fly Delta One Lie-Flat Seats on Domestic Routes in January 2027",
-      "summary": "Delta mostly uses its internationally-configured aircraft, well, on international flights.",
-      "url": "https://awardwallet.com/airlines/delta-skymiles/delta-one-domestic-routes/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-30T12:10:02Z",
-      "source": "AwardWallet"
-    },
-    {
-      "id": "baead359c936b135",
-      "title": "This Interactive Map Shows Every U.S. Airport Lounge \u2014 Even The Ones That Haven\u2019t Opened Yet [Roundup]",
-      "summary": "A new interactive map tracks every U.S.",
-      "url": "https://viewfromthewing.com/this-interactive-map-shows-every-u-s-airport-lounge-even-the-ones-that-havent-opened-yet-roundup/",
-      "thumbnailUrl": "https://viewfromthewing.com/wp-content/uploads/2024/03/dulles-chase-lounge.jpg",
-      "category": "News",
-      "publishedAt": "2026-12-30T12:04:06Z",
-      "source": "View from the Wing"
     }
   ]
 }
