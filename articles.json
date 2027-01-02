@@ -1,13 +1,23 @@
 {
-  "updatedAt": "2027-01-01T23:18:54Z",
+  "updatedAt": "2027-01-02T05:08:39Z",
   "articles": [
+    {
+      "id": "a68338239a17c674",
+      "title": "Flying Blue Promo Rewards: Fly U.S.-Europe From Just 18,750 Miles or 30k Miles in Premium Economy",
+      "summary": "Flying Blue Promo Rewards are back for January 2027!",
+      "url": "https://awardwallet.com/airlines/flying-blue/promo-rewards/",
+      "thumbnailUrl": null,
+      "category": "Deals",
+      "publishedAt": "2027-01-01T23:51:07Z",
+      "source": "AwardWallet"
+    },
     {
       "id": "14e2a2d8905ebc9a",
       "title": "Chase \u201cPay Yourself Back\u201d Complete Guide (updated categories and rates)",
       "summary": "Chase has been steadily hacking away at the value of its Pay Yourself Back (PYB) Program, whittling down both categories and redemption rat\u2026",
       "url": "https://frequentmiler.com/chase-pay-yourself-back/",
       "thumbnailUrl": "https://frequentmiler.com/wp-content/uploads/2020/05/Chase-Pay-Yourself-Back.png",
-      "category": "Card Updates",
+      "category": "Tips",
       "publishedAt": "2027-01-01T22:45:58Z",
       "source": "Frequent Miler"
     },
@@ -137,7 +147,7 @@
       "summary": "You won't want to miss out on a single point \u2014 or cent of cash back \u2014 on your spending.",
       "url": "https://thepointsguy.com/credit-cards/activate-chase-freedom-5x-earnings/",
       "thumbnailUrl": "https://media.thepointsguy.com/images/msjy4xtu/production/300d65a91aac6698bc64b232575e19d1fe677907-1600x1067.jpg?w=2048&fm=jpg&q=75&fit=max",
-      "category": "Tips",
+      "category": "Deals",
       "publishedAt": "2027-01-01T17:01:36Z",
       "source": "The Points Guy"
     },
@@ -300,16 +310,6 @@
       "category": "Card Updates",
       "publishedAt": "2026-12-31T13:01:21Z",
       "source": "The Points Guy"
-    },
-    {
-      "id": "e33787c3201f48d0",
-      "title": "Marriott Bonvoy Points Value: Based on 40,000+ Real Redemptions",
-      "summary": "Marriott Bonvoy points are worth an average of 0.93 cents apiece, based on actual redemptions by AwardWallet members.",
-      "url": "https://awardwallet.com/hotels/marriott-bonvoy/marriott-points-value/",
-      "thumbnailUrl": null,
-      "category": "Tips",
-      "publishedAt": "2026-12-31T12:00:40Z",
-      "source": "AwardWallet"
     },
     {
       "id": "17b7de3ecee596a6",
